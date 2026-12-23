@@ -27,6 +27,7 @@ dzlaba17/
 ├── Makefile
 ├── dzlaba17.sln
 ├── dzlaba17_AlgSchema.svg
+├── dzlaba17_AlgSchema.drawio
 ├── dzlaba17_AlgSchema.png
 ├── .gitignore
 └── README.md
@@ -129,6 +130,8 @@ dzlaba17/
 ### Блок-схема
 
 ![Блок-схема](dzlaba17_AlgSchema.svg)
+
+*Исходник схемы для draw.io: [dzlaba17_AlgSchema.drawio](dzlaba17_AlgSchema.drawio)*
 
 ---
 

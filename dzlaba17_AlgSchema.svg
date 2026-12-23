@@ -1,77 +1,498 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1260" viewBox="0 0 900 1260">
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2420" viewBox="0 0 1280 2420" content="&lt;?xml version=&quot;1.0&quot; encoding=&quot;utf-8&quot;?&gt;
+&lt;mxfile host=&quot;app.diagrams.net&quot; modified=&quot;2026-12-23T19:25:00.000Z&quot; agent=&quot;Mozilla/5.0&quot; version=&quot;24.7.17&quot; type=&quot;device&quot;&gt;
+  &lt;diagram id=&quot;flowchart&quot; name=&quot;Страница-1&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1200&quot; dy=&quot;800&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1280&quot; pageHeight=&quot;2420&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot;/&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;
+        &lt;mxCell id=&quot;start&quot; value=&quot;Начало&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;510&quot; y=&quot;28&quot; width=&quot;140&quot; height=&quot;44&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;init&quot; value=&quot;Настроить кодировку (chcp 65001,&amp;lt;br&amp;gt;UTF-8, LC_NUMERIC = &amp;quot;C&amp;quot;)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;415&quot; y=&quot;104&quot; width=&quot;330&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;in_size&quot; value=&quot;Ввести размер массива size&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;435&quot; y=&quot;195&quot; width=&quot;290&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_size&quot; value=&quot;size &amp;gt; 0 и&amp;lt;br&amp;gt;malloc != NULL?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;430&quot; y=&quot;279&quot; width=&quot;300&quot; height=&quot;82&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;err_size&quot; value=&quot;Вывести ошибку,&amp;lt;br&amp;gt;return -1&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;855&quot; y=&quot;291&quot; width=&quot;250&quot; height=&quot;58&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;fill&quot; value=&quot;full_elements(ptr_array, size);&amp;lt;br&amp;gt;calc_array = calc_elements(...)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;400&quot; y=&quot;397&quot; width=&quot;360&quot; height=&quot;58&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_calc&quot; value=&quot;calc_array != NULL?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;440&quot; y=&quot;487&quot; width=&quot;280&quot; height=&quot;78&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;err_calc&quot; value=&quot;Вывести &amp;quot;error&amp;quot;,&amp;lt;br&amp;gt;free(ptr_array), return -1&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;850&quot; y=&quot;496&quot; width=&quot;260&quot; height=&quot;60&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_ab&quot; value=&quot;Вывести исходный и новый&amp;lt;br&amp;gt;массивы (put_elements)&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;410&quot; y=&quot;600&quot; width=&quot;340&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;hw13&quot; value=&quot;ДЗ 13: min_pos = get_min_pos&amp;lt;br&amp;gt;(ptr_array, size)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;400&quot; y=&quot;688&quot; width=&quot;360&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_hw13&quot; value=&quot;Вывести первый min и&amp;lt;br&amp;gt;количество элементов min_pos&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;410&quot; y=&quot;776&quot; width=&quot;340&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;in_dst&quot; value=&quot;ДЗ 14: ввести dst&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;430&quot; y=&quot;867&quot; width=&quot;300&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_dst&quot; value=&quot;dst введено?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;450&quot; y=&quot;949&quot; width=&quot;260&quot; height=&quot;74&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;op_copy&quot; value=&quot;copyArray(ptr_array, dst, size);&amp;lt;br&amp;gt;вывести массив (put_elements)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;805&quot; y=&quot;955&quot; width=&quot;270&quot; height=&quot;62&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;in_be&quot; value=&quot;Зад. 2.1: ввести begin и end&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;425&quot; y=&quot;1077&quot; width=&quot;310&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_be&quot; value=&quot;0 &amp;lt;= begin &amp;lt;= end&amp;lt;br&amp;gt;и end &amp;lt; size?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;425&quot; y=&quot;1158&quot; width=&quot;310&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;err_be&quot; value=&quot;Вывести сообщение&amp;lt;br&amp;gt;об ошибке индексов&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;80&quot; y=&quot;1170&quot; width=&quot;240&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_sum&quot; value=&quot;Вывести сумму&amp;lt;br&amp;gt;sum_elements(begin, end)&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;825&quot; y=&quot;1169&quot; width=&quot;270&quot; height=&quot;58&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;in_find&quot; value=&quot;Зад. 2.2: ввести target&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;430&quot; y=&quot;1283&quot; width=&quot;300&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_find&quot; value=&quot;find_element(...)&amp;lt;br&amp;gt;!= -1?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;425&quot; y=&quot;1364&quot; width=&quot;310&quot; height=&quot;80&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_nofind&quot; value=&quot;Вывести:&amp;lt;br&amp;gt;«Элемент не найден (-1)»&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;1376&quot; width=&quot;250&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_find&quot; value=&quot;Вывести найденный&amp;lt;br&amp;gt;индекс элемента&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;835&quot; y=&quot;1376&quot; width=&quot;250&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;in_rng&quot; value=&quot;Зад. 2.3: ввести A и B&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;420&quot; y=&quot;1489&quot; width=&quot;320&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_rng&quot; value=&quot;min_in_value_range&amp;lt;br&amp;gt;== 1?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;420&quot; y=&quot;1571&quot; width=&quot;320&quot; height=&quot;82&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_norng&quot; value=&quot;Вывести:&amp;lt;br&amp;gt;«Элементов в [A, B] нет»&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;1584&quot; width=&quot;250&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_rng&quot; value=&quot;Вывести минимум&amp;lt;br&amp;gt;в интервале [A, B]&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;830&quot; y=&quot;1584&quot; width=&quot;260&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;op_slice&quot; value=&quot;ДЗ 17: slice = slice_from_first_&amp;lt;br&amp;gt;local_max(ptr_array, size, &amp;amp;n)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;395&quot; y=&quot;1693&quot; width=&quot;370&quot; height=&quot;58&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_slice&quot; value=&quot;slice != NULL и&amp;lt;br&amp;gt;slice_size &amp;gt; 0?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;420&quot; y=&quot;1783&quot; width=&quot;320&quot; height=&quot;82&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_noslice&quot; value=&quot;Вывести:&amp;lt;br&amp;gt;«Локальный max не найден»&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;1796&quot; width=&quot;250&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_slice&quot; value=&quot;Вывести slice (put_elements);&amp;lt;br&amp;gt;free(slice)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;830&quot; y=&quot;1793&quot; width=&quot;260&quot; height=&quot;62&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;op_del&quot; value=&quot;Зад. 3.1: size =&amp;lt;br&amp;gt;delete_min_and_max(&amp;amp;ptr_array, size)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;400&quot; y=&quot;1909&quot; width=&quot;360&quot; height=&quot;58&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_del&quot; value=&quot;size &amp;gt; 0?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;465&quot; y=&quot;1997&quot; width=&quot;230&quot; height=&quot;74&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_del&quot; value=&quot;Вывести массив&amp;lt;br&amp;gt;(put_elements)&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;815&quot; y=&quot;2007&quot; width=&quot;250&quot; height=&quot;54&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;chk_ins&quot; value=&quot;Зад. 3.2: size &amp;gt; 0?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;455&quot; y=&quot;2115&quot; width=&quot;250&quot; height=&quot;74&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;out_empty&quot; value=&quot;Вывести:&amp;lt;br&amp;gt;«Массив пуст»&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=20;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;2124&quot; width=&quot;250&quot; height=&quot;56&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;op_ins&quot; value=&quot;insert_around_min(-999);&amp;lt;br&amp;gt;вывести массив (put_elements)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;795&quot; y=&quot;2120&quot; width=&quot;290&quot; height=&quot;64&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;free_all&quot; value=&quot;free(ptr_array); free(calc_array)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;420&quot; y=&quot;2245&quot; width=&quot;320&quot; height=&quot;50&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;end&quot; value=&quot;Конец&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;arcSize=50;strokeColor=#000000;strokeWidth=1.5;fillColor=#ffffff;fontFamily=Arial;fontSize=14;fontColor=#000000;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;510&quot; y=&quot;2338&quot; width=&quot;140&quot; height=&quot;44&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_0&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;start&quot; target=&quot;init&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_1&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;init&quot; target=&quot;in_size&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_2&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in_size&quot; target=&quot;chk_size&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_3&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_size&quot; target=&quot;fill&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_4&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_size&quot; target=&quot;err_size&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_5&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;fill&quot; target=&quot;chk_calc&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_6&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_calc&quot; target=&quot;out_ab&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_7&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_calc&quot; target=&quot;err_calc&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_8&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;err_size&quot; target=&quot;end&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;1200&quot; y=&quot;320&quot;/&gt;
+            &lt;mxPoint x=&quot;1200&quot; y=&quot;2360&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_9&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;err_calc&quot; target=&quot;end&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;1200&quot; y=&quot;526&quot;/&gt;
+            &lt;mxPoint x=&quot;1200&quot; y=&quot;2360&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_10&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_ab&quot; target=&quot;hw13&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_11&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;hw13&quot; target=&quot;out_hw13&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_12&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_hw13&quot; target=&quot;in_dst&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_13&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in_dst&quot; target=&quot;chk_dst&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_14&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_dst&quot; target=&quot;op_copy&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_15&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_dst&quot; target=&quot;in_be&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_16&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;op_copy&quot; target=&quot;in_be&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;940&quot; y=&quot;1058&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1058&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_17&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in_be&quot; target=&quot;chk_be&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_18&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_be&quot; target=&quot;err_be&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_19&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_be&quot; target=&quot;out_sum&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_20&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;err_be&quot; target=&quot;in_find&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;200&quot; y=&quot;1260&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1260&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_21&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_sum&quot; target=&quot;in_find&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;960&quot; y=&quot;1260&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1260&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_22&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in_find&quot; target=&quot;chk_find&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_23&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_find&quot; target=&quot;out_nofind&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_24&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_find&quot; target=&quot;out_find&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_25&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_nofind&quot; target=&quot;in_rng&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;200&quot; y=&quot;1466&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1466&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_26&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_find&quot; target=&quot;in_rng&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;960&quot; y=&quot;1466&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1466&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_27&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;in_rng&quot; target=&quot;chk_rng&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_28&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_rng&quot; target=&quot;out_norng&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_29&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_rng&quot; target=&quot;out_rng&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_30&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_norng&quot; target=&quot;op_slice&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;200&quot; y=&quot;1674&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1674&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_31&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_rng&quot; target=&quot;op_slice&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;960&quot; y=&quot;1674&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1674&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_32&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;op_slice&quot; target=&quot;chk_slice&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_33&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_slice&quot; target=&quot;out_noslice&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_34&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_slice&quot; target=&quot;out_slice&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_35&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_noslice&quot; target=&quot;op_del&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;200&quot; y=&quot;1888&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1888&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_36&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_slice&quot; target=&quot;op_del&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;960&quot; y=&quot;1888&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;1888&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_37&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;op_del&quot; target=&quot;chk_del&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_38&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_del&quot; target=&quot;out_del&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_39&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_del&quot; target=&quot;chk_ins&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_40&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_del&quot; target=&quot;chk_ins&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;940&quot; y=&quot;2100&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;2100&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_41&quot; value=&quot;Нет&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_ins&quot; target=&quot;out_empty&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_42&quot; value=&quot;Да&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;chk_ins&quot; target=&quot;op_ins&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_43&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;out_empty&quot; target=&quot;free_all&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;200&quot; y=&quot;2222&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;2222&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_44&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;op_ins&quot; target=&quot;free_all&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;&lt;Array as=&quot;points&quot;&gt;
+            &lt;mxPoint x=&quot;940&quot; y=&quot;2222&quot;/&gt;
+            &lt;mxPoint x=&quot;580&quot; y=&quot;2222&quot;/&gt;
+          &lt;/Array&gt;&lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_45&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.5;endArrow=classic;endFill=1;fontFamily=Arial;fontSize=12;fontColor=#000000;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;free_all&quot; target=&quot;end&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;/&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;
+">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#000000" />
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
     </marker>
-    <style>
-      .shape { fill: #ffffff; stroke: #000000; stroke-width: 1.6; }
-      .line { fill: none; stroke: #000000; stroke-width: 1.4; }
-      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #000000; text-anchor: middle; }
-      .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #000000; text-anchor: middle; }
-    </style>
   </defs>
-  <rect width="900" height="1260" fill="#ffffff" />
-  <rect class="shape" x="280" y="21" width="160" height="42" rx="21" ry="21" />
-  <text class="txt" x="360" y="46.0">Начало</text>
-  <rect class="shape" x="190" y="94" width="340" height="48" />
-  <text class="txt" x="360" y="113.5">Настроить кодировку консоли</text>
-  <text class="txt" x="360" y="130.5">(chcp 65001, UTF-8, LC_NUMERIC="C")</text>
-  <polygon class="shape" points="226,175 526,175 494,221 194,221" />
-  <text class="txt" x="360" y="202.0">Ввести размер массива size</text>
-  <polygon class="shape" points="360,249 515,286 360,323 205,286" />
-  <text class="txt" x="360" y="281.5">size &gt; 0 и</text>
-  <text class="txt" x="360" y="298.5">malloc != NULL?</text>
-  <rect class="shape" x="180" y="357" width="360" height="50" />
-  <text class="txt" x="360" y="377.5">full_elements(ptr_array, size);</text>
-  <text class="txt" x="360" y="394.5">calc_array = calc_elements(ptr_array, size)</text>
-  <polygon class="shape" points="360,437 505,472 360,507 215,472" />
-  <text class="txt" x="360" y="476.0">calc_array != NULL?</text>
-  <polygon class="shape" points="196,542 556,542 524,590 164,590" />
-  <text class="txt" x="360" y="561.5">Вывести исходный и новый массивы</text>
-  <text class="txt" x="360" y="578.5">(put_elements)</text>
-  <rect class="shape" x="170" y="625" width="380" height="58" />
-  <text class="txt" x="360" y="649.5">ДЗ 13: get_min_pos(ptr_array, size)</text>
-  <text class="txt" x="360" y="666.5">ДЗ 14: ввести dst, copyArray(), вывести</text>
-  <rect class="shape" x="170" y="721" width="380" height="58" />
-  <text class="txt" x="360" y="745.5">Зад. 2.1–2.3: sum_elements [begin..end],</text>
-  <text class="txt" x="360" y="762.5">find_element, min_in_value_range [A, B]</text>
-  <rect class="shape" x="165" y="819" width="390" height="58" />
-  <text class="txt" x="360" y="843.5">ДЗ 17: slice_from_first_local_max</text>
-  <text class="txt" x="360" y="860.5">(пошаговый realloc), вывести, free(slice)</text>
-  <rect class="shape" x="170" y="917" width="380" height="58" />
-  <text class="txt" x="360" y="941.5">Зад. 3.1: delete_min_and_max(&amp;ptr_array, size)</text>
-  <text class="txt" x="360" y="958.5">Зад. 3.2: insert_around_min(-999)</text>
-  <polygon class="shape" points="201,1019 551,1019 519,1065 169,1065" />
-  <text class="txt" x="360" y="1046.0">Вывести итоговый массив (если size &gt; 0)</text>
-  <rect class="shape" x="195" y="1103" width="330" height="46" />
-  <text class="txt" x="360" y="1130.0">free(ptr_array); free(calc_array)</text>
-  <rect class="shape" x="280" y="1187" width="160" height="42" rx="21" ry="21" />
-  <text class="txt" x="360" y="1212.0">Конец</text>
-  <polygon class="shape" points="601,261 851,261 819,311 569,311" />
-  <text class="txt" x="710" y="281.5">Вывести ошибку,</text>
-  <text class="txt" x="710" y="298.5">return -1</text>
-  <polygon class="shape" points="601,445 851,445 819,499 569,499" />
-  <text class="txt" x="710" y="467.5">Вывести "error",</text>
-  <text class="txt" x="710" y="484.5">free(ptr_array), return -1</text>
-  <polyline class="line" points="360,63 360,94" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,142 360,175" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,221 360,249" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,323 360,357" marker-end="url(#arrow)" />
-  <text class="lbl" x="378" y="338">Да</text>
-  <polyline class="line" points="515,286 585,286" marker-end="url(#arrow)" />
-  <text class="lbl" x="548" y="276">Нет</text>
-  <polyline class="line" points="360,407 360,437" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,507 360,542" marker-end="url(#arrow)" />
-  <text class="lbl" x="378" y="522">Да</text>
-  <polyline class="line" points="505,472 585,472" marker-end="url(#arrow)" />
-  <text class="lbl" x="544" y="462">Нет</text>
-  <polyline class="line" points="360,590 360,625" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,683 360,721" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,779 360,819" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,877 360,917" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,975 360,1019" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,1065 360,1103" marker-end="url(#arrow)" />
-  <polyline class="line" points="360,1149 360,1187" marker-end="url(#arrow)" />
-  <polyline class="line" points="835,286 865,286 865,1208 440,1208" marker-end="url(#arrow)" />
-  <polyline class="line" points="835,472 865,472" />
+  <rect x="0" y="0" width="1280" height="2420" fill="#ffffff" />
+  <path d="M 580.00 72.00 L 580.00 104.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 160.00 L 580.00 195.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 245.00 L 580.00 279.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 361.00 L 580.00 397.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="567.00" y="368.00" width="26" height="19" fill="#ffffff" />
+  <text x="580" y="382" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 730.00 320.00 L 855.00 320.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="774.00" y="310.00" width="32" height="19" fill="#ffffff" />
+  <text x="790" y="324" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 580.00 455.00 L 580.00 487.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 565.00 L 580.00 600.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="567.00" y="572.00" width="26" height="19" fill="#ffffff" />
+  <text x="580" y="586" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 720.00 526.00 L 850.00 526.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="769.00" y="516.00" width="32" height="19" fill="#ffffff" />
+  <text x="785" y="530" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 1105.00 320.00 L 1200.00 320.00 L 1200.00 2360.00 L 650.00 2360.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 1110.00 526.00 L 1200.00 526.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 656.00 L 580.00 688.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 744.00 L 580.00 776.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 832.00 L 580.00 867.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 580.00 917.00 L 580.00 949.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 710.00 986.00 L 805.00 986.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="742.00" y="976.00" width="26" height="19" fill="#ffffff" />
+  <text x="755" y="990" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 580.00 1023.00 L 580.00 1077.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="564.00" y="1029.00" width="32" height="19" fill="#ffffff" />
+  <text x="580" y="1043" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 940.00 1017.00 L 940.00 1058.00 L 580.00 1058.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 1127.00 L 580.00 1158.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 425.00 1198.00 L 320.00 1198.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="356.00" y="1188.00" width="32" height="19" fill="#ffffff" />
+  <text x="372" y="1202" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 735.00 1198.00 L 825.00 1198.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="767.00" y="1188.00" width="26" height="19" fill="#ffffff" />
+  <text x="780" y="1202" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 200.00 1226.00 L 200.00 1260.00 L 580.00 1260.00 L 580.00 1283.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 960.00 1227.00 L 960.00 1260.00 L 580.00 1260.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 1333.00 L 580.00 1364.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 425.00 1404.00 L 325.00 1404.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="359.00" y="1394.00" width="32" height="19" fill="#ffffff" />
+  <text x="375" y="1408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 735.00 1404.00 L 835.00 1404.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="772.00" y="1394.00" width="26" height="19" fill="#ffffff" />
+  <text x="785" y="1408" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 200.00 1432.00 L 200.00 1466.00 L 580.00 1466.00 L 580.00 1489.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 960.00 1432.00 L 960.00 1466.00 L 580.00 1466.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 1539.00 L 580.00 1571.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 420.00 1612.00 L 325.00 1612.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="356.00" y="1602.00" width="32" height="19" fill="#ffffff" />
+  <text x="372" y="1616" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 740.00 1612.00 L 830.00 1612.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="772.00" y="1602.00" width="26" height="19" fill="#ffffff" />
+  <text x="785" y="1616" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 200.00 1640.00 L 200.00 1674.00 L 580.00 1674.00 L 580.00 1693.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 960.00 1640.00 L 960.00 1674.00 L 580.00 1674.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 1751.00 L 580.00 1783.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 420.00 1824.00 L 325.00 1824.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="356.00" y="1814.00" width="32" height="19" fill="#ffffff" />
+  <text x="372" y="1828" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 740.00 1824.00 L 830.00 1824.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="772.00" y="1814.00" width="26" height="19" fill="#ffffff" />
+  <text x="785" y="1828" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 200.00 1852.00 L 200.00 1888.00 L 580.00 1888.00 L 580.00 1909.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 960.00 1855.00 L 960.00 1888.00 L 580.00 1888.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 1967.00 L 580.00 1997.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 695.00 2034.00 L 815.00 2034.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="742.00" y="2024.00" width="26" height="19" fill="#ffffff" />
+  <text x="755" y="2038" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 580.00 2071.00 L 580.00 2115.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="564.00" y="2076.00" width="32" height="19" fill="#ffffff" />
+  <text x="580" y="2090" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 940.00 2061.00 L 940.00 2100.00 L 580.00 2100.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 455.00 2152.00 L 325.00 2152.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="374.00" y="2142.00" width="32" height="19" fill="#ffffff" />
+  <text x="390" y="2156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Нет</text>
+  <path d="M 705.00 2152.00 L 795.00 2152.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect x="737.00" y="2142.00" width="26" height="19" fill="#ffffff" />
+  <text x="750" y="2156" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000">Да</text>
+  <path d="M 200.00 2180.00 L 200.00 2222.00 L 580.00 2222.00 L 580.00 2245.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <path d="M 940.00 2184.00 L 940.00 2222.00 L 580.00 2222.00" fill="none" stroke="#000000" stroke-width="1.7" />
+  <path d="M 580.00 2295.00 L 580.00 2338.00" fill="none" stroke="#000000" stroke-width="1.7" marker-end="url(#arrow)" />
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="510" y="28" width="140" height="44" rx="22" ry="22" />
+  <text x="580" y="55.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Начало</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="415" y="104" width="330" height="56" />
+  <text x="580" y="128.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Настроить кодировку (chcp 65001,</text>
+  <text x="580" y="146.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">UTF-8, LC_NUMERIC = "C")</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="453,195 743,195 707,245 417,245" />
+  <text x="580" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Ввести размер массива size</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,279 730,320 580,361 430,320" />
+  <text x="580" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">size &gt; 0 и</text>
+  <text x="580" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">malloc != NULL?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="873,291 1123,291 1087,349 837,349" />
+  <text x="980" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести ошибку,</text>
+  <text x="980" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">return -1</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="400" y="397" width="360" height="58" />
+  <text x="580" y="422.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">full_elements(ptr_array, size);</text>
+  <text x="580" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">calc_array = calc_elements(...)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,487 720,526 580,565 440,526" />
+  <text x="580" y="531.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">calc_array != NULL?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="868,496 1128,496 1092,556 832,556" />
+  <text x="980" y="522.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести "error",</text>
+  <text x="980" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">free(ptr_array), return -1</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="428,600 768,600 732,656 392,656" />
+  <text x="580" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести исходный и новый</text>
+  <text x="580" y="642.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">массивы (put_elements)</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="400" y="688" width="360" height="56" />
+  <text x="580" y="712.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">ДЗ 13: min_pos = get_min_pos</text>
+  <text x="580" y="730.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">(ptr_array, size)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="428,776 768,776 732,832 392,832" />
+  <text x="580" y="800.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести первый min и</text>
+  <text x="580" y="818.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">количество элементов min_pos</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="448,867 748,867 712,917 412,917" />
+  <text x="580" y="897.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">ДЗ 14: ввести dst</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,949 710,986 580,1023 450,986" />
+  <text x="580" y="991.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">dst введено?</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="805" y="955" width="270" height="62" />
+  <text x="940" y="982.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">copyArray(ptr_array, dst, size);</text>
+  <text x="940" y="1000.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">вывести массив (put_elements)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="443,1077 753,1077 717,1127 407,1127" />
+  <text x="580" y="1107.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Зад. 2.1: ввести begin и end</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,1158 735,1198 580,1238 425,1198" />
+  <text x="580" y="1194.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">0 &lt;= begin &lt;= end</text>
+  <text x="580" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">и end &lt; size?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="98,1170 338,1170 302,1226 62,1226" />
+  <text x="200" y="1194.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести сообщение</text>
+  <text x="200" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">об ошибке индексов</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="843,1169 1113,1169 1077,1227 807,1227" />
+  <text x="960" y="1194.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести сумму</text>
+  <text x="960" y="1212.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">sum_elements(begin, end)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="448,1283 748,1283 712,1333 412,1333" />
+  <text x="580" y="1313.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Зад. 2.2: ввести target</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,1364 735,1404 580,1444 425,1404" />
+  <text x="580" y="1400.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">find_element(...)</text>
+  <text x="580" y="1418.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">!= -1?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="93,1376 343,1376 307,1432 57,1432" />
+  <text x="200" y="1400.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести:</text>
+  <text x="200" y="1418.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">«Элемент не найден (-1)»</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="853,1376 1103,1376 1067,1432 817,1432" />
+  <text x="960" y="1400.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести найденный</text>
+  <text x="960" y="1418.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">индекс элемента</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="438,1489 758,1489 722,1539 402,1539" />
+  <text x="580" y="1519.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Зад. 2.3: ввести A и B</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,1571 740,1612 580,1653 420,1612" />
+  <text x="580" y="1608.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">min_in_value_range</text>
+  <text x="580" y="1626.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">== 1?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="93,1584 343,1584 307,1640 57,1640" />
+  <text x="200" y="1608.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести:</text>
+  <text x="200" y="1626.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">«Элементов в [A, B] нет»</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="848,1584 1108,1584 1072,1640 812,1640" />
+  <text x="960" y="1608.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести минимум</text>
+  <text x="960" y="1626.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">в интервале [A, B]</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="395" y="1693" width="370" height="58" />
+  <text x="580" y="1718.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">ДЗ 17: slice = slice_from_first_</text>
+  <text x="580" y="1736.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">local_max(ptr_array, size, &amp;n)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,1783 740,1824 580,1865 420,1824" />
+  <text x="580" y="1820.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">slice != NULL и</text>
+  <text x="580" y="1838.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">slice_size &gt; 0?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="93,1796 343,1796 307,1852 57,1852" />
+  <text x="200" y="1820.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести:</text>
+  <text x="200" y="1838.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">«Локальный max не найден»</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="830" y="1793" width="260" height="62" />
+  <text x="960" y="1820.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести slice (put_elements);</text>
+  <text x="960" y="1838.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">free(slice)</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="400" y="1909" width="360" height="58" />
+  <text x="580" y="1934.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Зад. 3.1: size =</text>
+  <text x="580" y="1952.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">delete_min_and_max(&amp;ptr_array, size)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,1997 695,2034 580,2071 465,2034" />
+  <text x="580" y="2039.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">size &gt; 0?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="833,2007 1083,2007 1047,2061 797,2061" />
+  <text x="940" y="2030.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести массив</text>
+  <text x="940" y="2048.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">(put_elements)</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="580,2115 705,2152 580,2189 455,2152" />
+  <text x="580" y="2157.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Зад. 3.2: size &gt; 0?</text>
+  <polygon fill="#ffffff" stroke="#000000" stroke-width="1.6" points="93,2124 343,2124 307,2180 57,2180" />
+  <text x="200" y="2148.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Вывести:</text>
+  <text x="200" y="2166.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">«Массив пуст»</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="795" y="2120" width="290" height="64" />
+  <text x="940" y="2148.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">insert_around_min(-999);</text>
+  <text x="940" y="2166.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">вывести массив (put_elements)</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="420" y="2245" width="320" height="50" />
+  <text x="580" y="2275.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">free(ptr_array); free(calc_array)</text>
+  <rect fill="#ffffff" stroke="#000000" stroke-width="1.6" x="510" y="2338" width="140" height="44" rx="22" ry="22" />
+  <text x="580" y="2365.0" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#000000">Конец</text>
 </svg>
