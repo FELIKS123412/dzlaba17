@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1260" viewBox="0 0 900 1260">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#000000" />
+    </marker>
+    <style>
+      .shape { fill: #ffffff; stroke: #000000; stroke-width: 1.6; }
+      .line { fill: none; stroke: #000000; stroke-width: 1.4; }
+      .txt { font-family: Arial, Helvetica, sans-serif; font-size: 13px; fill: #000000; text-anchor: middle; }
+      .lbl { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #000000; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="900" height="1260" fill="#ffffff" />
+  <rect class="shape" x="280" y="21" width="160" height="42" rx="21" ry="21" />
+  <text class="txt" x="360" y="46.0">Начало</text>
+  <rect class="shape" x="190" y="94" width="340" height="48" />
+  <text class="txt" x="360" y="113.5">Настроить кодировку консоли</text>
+  <text class="txt" x="360" y="130.5">(chcp 65001, UTF-8, LC_NUMERIC="C")</text>
+  <polygon class="shape" points="226,175 526,175 494,221 194,221" />
+  <text class="txt" x="360" y="202.0">Ввести размер массива size</text>
+  <polygon class="shape" points="360,249 515,286 360,323 205,286" />
+  <text class="txt" x="360" y="281.5">size &gt; 0 и</text>
+  <text class="txt" x="360" y="298.5">malloc != NULL?</text>
+  <rect class="shape" x="180" y="357" width="360" height="50" />
+  <text class="txt" x="360" y="377.5">full_elements(ptr_array, size);</text>
+  <text class="txt" x="360" y="394.5">calc_array = calc_elements(ptr_array, size)</text>
+  <polygon class="shape" points="360,437 505,472 360,507 215,472" />
+  <text class="txt" x="360" y="476.0">calc_array != NULL?</text>
+  <polygon class="shape" points="196,542 556,542 524,590 164,590" />
+  <text class="txt" x="360" y="561.5">Вывести исходный и новый массивы</text>
+  <text class="txt" x="360" y="578.5">(put_elements)</text>
+  <rect class="shape" x="170" y="625" width="380" height="58" />
+  <text class="txt" x="360" y="649.5">ДЗ 13: get_min_pos(ptr_array, size)</text>
+  <text class="txt" x="360" y="666.5">ДЗ 14: ввести dst, copyArray(), вывести</text>
+  <rect class="shape" x="170" y="721" width="380" height="58" />
+  <text class="txt" x="360" y="745.5">Зад. 2.1–2.3: sum_elements [begin..end],</text>
+  <text class="txt" x="360" y="762.5">find_element, min_in_value_range [A, B]</text>
+  <rect class="shape" x="165" y="819" width="390" height="58" />
+  <text class="txt" x="360" y="843.5">ДЗ 17: slice_from_first_local_max</text>
+  <text class="txt" x="360" y="860.5">(пошаговый realloc), вывести, free(slice)</text>
+  <rect class="shape" x="170" y="917" width="380" height="58" />
+  <text class="txt" x="360" y="941.5">Зад. 3.1: delete_min_and_max(&amp;ptr_array, size)</text>
+  <text class="txt" x="360" y="958.5">Зад. 3.2: insert_around_min(-999)</text>
+  <polygon class="shape" points="201,1019 551,1019 519,1065 169,1065" />
+  <text class="txt" x="360" y="1046.0">Вывести итоговый массив (если size &gt; 0)</text>
+  <rect class="shape" x="195" y="1103" width="330" height="46" />
+  <text class="txt" x="360" y="1130.0">free(ptr_array); free(calc_array)</text>
+  <rect class="shape" x="280" y="1187" width="160" height="42" rx="21" ry="21" />
+  <text class="txt" x="360" y="1212.0">Конец</text>
+  <polygon class="shape" points="601,261 851,261 819,311 569,311" />
+  <text class="txt" x="710" y="281.5">Вывести ошибку,</text>
+  <text class="txt" x="710" y="298.5">return -1</text>
+  <polygon class="shape" points="601,445 851,445 819,499 569,499" />
+  <text class="txt" x="710" y="467.5">Вывести "error",</text>
+  <text class="txt" x="710" y="484.5">free(ptr_array), return -1</text>
+  <polyline class="line" points="360,63 360,94" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,142 360,175" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,221 360,249" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,323 360,357" marker-end="url(#arrow)" />
+  <text class="lbl" x="378" y="338">Да</text>
+  <polyline class="line" points="515,286 585,286" marker-end="url(#arrow)" />
+  <text class="lbl" x="548" y="276">Нет</text>
+  <polyline class="line" points="360,407 360,437" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,507 360,542" marker-end="url(#arrow)" />
+  <text class="lbl" x="378" y="522">Да</text>
+  <polyline class="line" points="505,472 585,472" marker-end="url(#arrow)" />
+  <text class="lbl" x="544" y="462">Нет</text>
+  <polyline class="line" points="360,590 360,625" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,683 360,721" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,779 360,819" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,877 360,917" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,975 360,1019" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,1065 360,1103" marker-end="url(#arrow)" />
+  <polyline class="line" points="360,1149 360,1187" marker-end="url(#arrow)" />
+  <polyline class="line" points="835,286 865,286 865,1208 440,1208" marker-end="url(#arrow)" />
+  <polyline class="line" points="835,472 865,472" />
+</svg>

@@ -26,6 +26,8 @@ dzlaba17/
 │   └── run_tests.sh
 ├── Makefile
 ├── dzlaba17.sln
+├── dzlaba17_AlgSchema.svg
+├── dzlaba17_AlgSchema.png
 ├── .gitignore
 └── README.md
 ```
@@ -123,6 +125,10 @@ dzlaba17/
 10. Удалить минимальный и максимальный элементы через `delete_min_and_max()` и вывести массив.
 11. Если массив не пуст, вставить `-999.0` до и после минимального элемента через `insert_around_min()` и вывести массив.
 12. Освободить `ptr_array` и `calc_array` через `free()` и завершить программу.
+
+### Блок-схема
+
+![Блок-схема](dzlaba17_AlgSchema.svg)
 
 ---
 
