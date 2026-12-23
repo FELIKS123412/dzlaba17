@@ -1,0 +1,20 @@
+# Visual Studio
+.vs/
+*.vsidx
+*.suo
+*.user
+bin/
+obj/
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Makefile / GCC
+arrays
+test_arrays
+*.o
+*.out
